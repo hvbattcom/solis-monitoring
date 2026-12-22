@@ -1,3 +1,5 @@
+> **Retired (2026-12-22).** This project continues in [hvbattcom/solar-management](https://github.com/hvbattcom/solar-management) (folder `solis/`). No further changes are made here.
+
 # ☀️ solis-monitor
 
 > **Know exactly what your solar system is doing — in real time.**

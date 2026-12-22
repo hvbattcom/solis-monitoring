@@ -1,0 +1,9 @@
+config.cfg
+
+# Python
+__pycache__/
+*.py[cod]
+*.prom
+*.prom.tmp
+.venv/
+venv/
